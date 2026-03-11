@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hollywood Studios Careers</title>
+<style>
+body{
+background:black;
+color:gold;
+font-family:Arial;
+text-align:center;
+}
+
+.box{
+background:#111;
+width:350px;
+margin:auto;
+margin-top:80px;
+padding:20px;
+border-radius:10px;
+}
+
+input{
+width:90%;
+padding:10px;
+margin:8px;
+}
+
+button{
+background:gold;
+border:none;
+padding:10px 20px;
+font-weight:bold;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>🎬 Hollywood Studios</h1>
+<p>Apply to work in film production</p>
+
+<form>
+<input type="text" placeholder="Full Name"><br>
+<input type="email" placeholder="Email"><br>
+<input type="text" placeholder="Position"><br>
+
+<p>Upload Resume</p>
+<input type="file"><br><br>
+
+<button>Submit Application</button>
+</form>
+</div>
+
+</body>
+</html>
